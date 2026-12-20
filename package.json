@@ -5,7 +5,7 @@
   "main": "./src/index.js",
   "homepage": "https://github.com/mzbac/plattar",
   "author": "Anchen li",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "npm": ">=3.0.0"
   },
